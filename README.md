@@ -10,7 +10,7 @@ A neural-network surrogate for the Wageningen B-series propeller polynomials, pl
 
 | File | Description |
 |------|-------------|
-| `ex02.ipynb` | **Main report notebook** (full report with sections, K-fold CV, LR-aware loss plot) |
+| `prop_opt_notebook.ipynb` | **Main report notebook** (full report with sections, K-fold CV, LR-aware loss plot) |
 | `Ct.dat`, `Cq.dat` | Wageningen B-series polynomial coefficients (input data) |
 | `wageningen.dat` | Auto-generated 10 000-row dataset (written by Phase 1) |
 | `scaler_X.pkl`, `scaler_y.pkl` | Persisted `StandardScaler` objects |
