@@ -1,10 +1,8 @@
-# Assignment 02 — Propeller ANN Surrogate
+# Propeller ANN Surrogate
 
 A neural-network surrogate for the Wageningen B-series propeller polynomials, plus two open-water optimization tasks (fixed diameter and optimal diameter). Three activation functions (ReLU, Sigmoid, Tanh) tuned via Gaussian-Process Bayesian optimization, validated with K=10-fold cross-validation, and an optimizer comparison (Adam, SGD, RMSprop).
 
 **Author:** Arghya Kamol Roy
-**Matrikel-Nr.:** 225200984
-**Course:** Application of Machine Learning to Practical Ship Hydromechanics Problems
 
 ---
 
